@@ -1,7 +1,12 @@
-import type { NextConfig } from "next";
+// next.config.ts
+import createNextIntlPlugin from 'next-intl/plugin';
+import type { NextConfig } from 'next';
+
+// Point to the config file at project root
+const withNextIntl = createNextIntlPlugin('./next-intl.config.ts');
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // any other Next.js options you want
 };
 
-export default nextConfig;
+export default withNextIntl(nextConfig);

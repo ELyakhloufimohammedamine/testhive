@@ -1,0 +1,25 @@
+{
+  "nav.services": "Services",
+  "nav.pricing": "Pricing",
+  "nav.about": "About",
+  "nav.why": "Why Us",
+  "nav.contact": "Contact",
+
+  "cta.book": "Book Your Call",
+  "cta.exploreServices": "Explore Services",
+  "cta.getStarted": "Get Started",
+
+  "hero.title": "Quality Assured. Every Release.",
+  "hero.subtitle": "We help IT leaders ship faster with reliable QA — from manual testing to automation in 90 days.",
+
+  "services.title": "Services",
+  "services.lead": "Choose the engagement that fits your release cadence and risk profile.",
+  "services.manual.title": "Manual Testing",
+  "services.manual.desc": "Exploratory, regression, and functional validation to catch issues early and often.",
+  "services.automation.title": "Test Automation",
+  "services.automation.desc": "E2E automation in under 90 days with Cypress, Playwright, or Selenium. CI dashboards included.",
+  "services.strategy.title": "QA Strategy & Consulting",
+  "services.strategy.desc": "Risk-based plans, measurable KPIs, and process improvement to ship predictably.",
+  "services.custom.title": "Custom Software QA",
+  "services.custom.desc": "Tailored QA programs aligned to your domain, roadmap, and SLAs."
+}

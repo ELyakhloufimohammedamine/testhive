@@ -1,0 +1,25 @@
+{
+  "nav.services": "Diensten",
+  "nav.pricing": "Prijzen",
+  "nav.about": "Over",
+  "nav.why": "Waarom wij",
+  "nav.contact": "Contact",
+
+  "cta.book": "Plan een gesprek",
+  "cta.exploreServices": "Ontdek diensten",
+  "cta.getStarted": "Aan de slag",
+
+  "hero.title": "Kwaliteit geborgd. Elke release.",
+  "hero.subtitle": "Wij helpen IT-leiders sneller te leveren met betrouwbare QA — van handmatig testen tot automatisering in 90 dagen.",
+
+  "services.title": "Diensten",
+  "services.lead": "Kies de aanpak die past bij jullie releases en risicoprofiel.",
+  "services.manual.title": "Handmatig testen",
+  "services.manual.desc": "Exploratory-, regressie- en functionele validatie om issues vroeg te vangen.",
+  "services.automation.title": "Testautomatisering",
+  "services.automation.desc": "E2E-automatisering binnen 90 dagen met Cypress, Playwright of Selenium. Inclusief CI-dashboards.",
+  "services.strategy.title": "QA-strategie & advies",
+  "services.strategy.desc": "Risicogestuurde plannen, meetbare KPI's en procesverbetering voor voorspelbare releases.",
+  "services.custom.title": "Maatwerk Software QA",
+  "services.custom.desc": "Maatwerk QA-programma's afgestemd op jullie domein, roadmap en SLA's."
+}
